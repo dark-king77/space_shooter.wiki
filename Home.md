@@ -21,3 +21,22 @@ step 2:
 ![Screenshot (193)_LI](https://github.com/user-attachments/assets/059b1776-9ee3-4634-99cb-174e0de332d1)
 
 ***
+
+step 3:
+
+***
+
+**Navigate to the directory where the file is extracted and locate the files setup.bat and launch.bat**
+![Screenshot (195)_LI](https://github.com/user-attachments/assets/b6db1c82-e2f0-43e5-a5f4-e0086e4a404b)
+<br/><br/>
+**Open them in a text editor there you will see a path following the --module-path <br/> remove the path and paste the path of the lib directory of the JavaFX that we copied in the previous step**
+![Screenshot (197)_LI](https://github.com/user-attachments/assets/dae0e529-73af-42d8-8bc3-60ba4018926e)
+![Screenshot (196)_LI](https://github.com/user-attachments/assets/7ffedaa1-a08e-4952-b4a2-253fb3a2e213)
+
+<br/>
+
+***
+step 4:
+
+***
+**execute the setup.bat this compiles the class files for your java version <br/> Now execute the launch.bat to paly the game<br/>💥💥💥 BOOM💥💥💥**
